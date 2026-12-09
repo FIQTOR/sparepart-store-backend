@@ -786,3 +786,12 @@ php -S 127.0.0.1:8000 router.php
 Proyek ini dilisensikan di bawah **MIT License**. Lihat file [LICENSE](LICENSE).
 
 Copyright (c) 2026 Sparepart Store Backend Contributors.
+
+---
+
+## ☕ Support Developer
+
+If you find this project helpful, consider supporting the developer:
+
+- **Saweria:** https://saweria.co/fiqtor
+- **Buy Me a Coffee:** https://buymeacoffee.com/fiqtor
